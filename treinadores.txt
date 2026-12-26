@@ -1,0 +1,12 @@
+T,Ash,3
+P,Pikachu,25
+P,Bulbasaur,18
+P,Pidgey,12
+T,Misty,1
+P,Squirtle,20
+P,Magikarp,5
+P,Magikarp,9
+T,Brock,1
+P,Geodude,22
+P,Onix,15
+T,Ana,0
